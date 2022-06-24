@@ -4,6 +4,6 @@
     * roadblocks: need to review SQL normalization to ensure 3NF compliance.
 
 * Friday 6/24: 
-    * yesterday: 
-    * today: 
-    * roadblocks:
+    * yesterday: DB set up, models
+    * today: user story 1 backend (logging in)
+    * roadblocks: figuring out a way to persist log in across multiple pages (JS??)
