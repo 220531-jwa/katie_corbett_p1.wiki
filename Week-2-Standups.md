@@ -7,9 +7,9 @@
     * today: backend - employee submitting final grade/etc. and seeing status of request
     * roadblocks: need to look into Javalin access manager stuff + refresh RESTful endpoint knowledge
 * Wednesday
-    * yesterday: 
-    * today: 
-    * roadblocks:
+    * yesterday: finished up backend - updating requests from both employee's and FM's perspective + deleting requests
+    * today: starting on frontend - login and submitting reimbursement requests
+    * roadblocks: none atm?
 * Thursday
     * yesterday: 
     * today: 
