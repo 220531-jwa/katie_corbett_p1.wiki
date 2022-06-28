@@ -1,11 +1,11 @@
 * Monday 
     * yesterday: worked on login backend.
     * today: working on backend request submitting
-    * roadblocks: how to control who can access/change what. Specific column in request table that ONLY Finance Mgrs should be able to change. 
+    * roadblocks: how to control who can access/change what. Specific column in request table that ONLY Finance Mgrs should be able to change
 * Tuesday
-    * yesterday: 
-    * today: 
-    * roadblocks:
+    * yesterday: worked on backend submitting and viewing requests
+    * today: backend - employee submitting final grade/etc. and seeing status of request
+    * roadblocks: need to look into Javalin access manager stuff + refresh RESTful endpoint knowledge
 * Wednesday
     * yesterday: 
     * today: 
