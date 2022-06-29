@@ -7,7 +7,7 @@
     * today: backend - employee submitting final grade/etc. and seeing status of request
     * roadblocks: need to look into Javalin access manager stuff + refresh RESTful endpoint knowledge
 * Wednesday
-    * yesterday: finished up backend - updating requests from both employee's and FM's perspective + deleting requests, started on frontend login
+    * yesterday: finished up backend - updating requests from both employee's and FM's perspective, started on frontend login
     * today: getting stuff displaying for employees + request form (front-end)
     * roadblocks: how to send different types of users on different HTML paths (how to determine from DB in JS which user type they are - need to send up through Java?)
 * Thursday
