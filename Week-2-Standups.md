@@ -11,9 +11,9 @@
     * today: getting stuff displaying for employees + request form (front-end)
     * roadblocks: how to send different types of users on different HTML paths (how to determine from DB in JS which user type they are - need to send up through Java?)
 * Thursday
-    * yesterday: 
-    * today: 
-    * roadblocks:
+    * yesterday: got front-end request submission working (not Selenium-tested yet)
+    * today: working on updating requests with final grade/approval or denial
+    * roadblocks: Selenium/Cucumber testing - need to re-watch some lectures
 * Friday
     * yesterday: 
     * today: 
