@@ -15,6 +15,6 @@
     * today: working on updating requests with final grade/approval or denial
     * roadblocks: Selenium/Cucumber testing - need to re-watch some lectures
 * Friday
-    * yesterday: 
-    * today: 
-    * roadblocks:
+    * yesterday: got front-end employee request view working
+    * today: finishing up front-end
+    * roadblocks: need to spend more time with Selenium tests/demos and make sure I understand them
